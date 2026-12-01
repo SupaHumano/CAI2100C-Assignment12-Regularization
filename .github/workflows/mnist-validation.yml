@@ -1,0 +1,52 @@
+name: Full MNIST academic validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/mnist-validation.yml'
+permissions:
+  contents: read
+concurrency:
+  group: mnist-academic-validation
+  cancel-in-progress: false
+jobs:
+  full-mnist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      KERAS_BACKEND: tensorflow
+      TF_NUM_INTRAOP_THREADS: '2'
+      TF_NUM_INTEROP_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install reproducible CPU environment
+        run: python -m pip install 'tensorflow-cpu==2.20.0' 'keras==3.13.2' 'numpy<3' pandas scikit-learn matplotlib jupyter nbconvert
+      - name: Execute complete academic notebook
+        run: |
+          mkdir -p execution
+          jupyter nbconvert --to notebook --execute academic/Assignment_12_Course_Submission.ipynb --output-dir="$(pwd)/execution" --output=Executed_Assignment_12.ipynb --ExecutePreprocessor.timeout=-1
+      - name: Validate full MNIST results and prepare aggregate evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          result="$(find . -path '*/academic_evidence/results.json' -print -quit)"
+          test -n "$result"
+          source_dir="$(dirname "$result")"
+          mkdir -p aggregate-evidence
+          python tests/validate_results.py "$result" | tee aggregate-evidence/validation.json
+          cp "$source_dir"/*.json "$source_dir"/*.csv "$source_dir"/*.png aggregate-evidence/
+          echo 'Full MNIST notebook executed; aggregate results validated.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'No raw dataset, notebook image outputs or trained weights uploaded.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload aggregate results only
+        uses: actions/upload-artifact@v4
+        with:
+          name: Assignment12-MNIST-aggregate-evidence
+          path: aggregate-evidence/
+          retention-days: 1
+          if-no-files-found: error
