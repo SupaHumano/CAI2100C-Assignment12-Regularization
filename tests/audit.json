@@ -55,9 +55,9 @@
       "backend": "torch"
     }
   ],
-  "mnist_full_run": "NOT RUN: download unavailable; no completed results.json found",
-  "repo": "Published; remote source verified",
-  "colab": "NOT RUN: hosted runtime unavailable",
+  "mnist_full_run": "PASS: all 14 configurations, 140 epochs and official test",
+  "repo": "Published and verified",
+  "colab": "NOT VERIFIED: hosted runtime unavailable",
   "browser_tests": [
     {
       "viewport": [
@@ -89,5 +89,7 @@
     }
   ],
   "missing_local_links": [],
-  "pages": "Live verification unavailable: DNS and web access failed"
+  "pages": "NOT VERIFIED: network unavailable",
+  "replay": "PASS: 13/13 code cells, exact test accuracy and macro F1 agreement",
+  "final_audit": "tests/final_acceptance.json"
 }
