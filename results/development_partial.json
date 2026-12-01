@@ -1,0 +1,43 @@
+{
+  "status": "PARTIAL_DEVELOPMENT_ONLY",
+  "dataset": "MNIST",
+  "dataset_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+  "counts": {
+    "train": 54000,
+    "validation": 6000,
+    "test": 10000
+  },
+  "backend": "Keras 3.13.2 / PyTorch CPU",
+  "seed": 128,
+  "epochs": 10,
+  "batch_size": 128,
+  "completed": 2,
+  "total": 14,
+  "official_test_evaluated": false,
+  "models": [
+    {
+      "name": "baseline_0",
+      "method": "Baseline",
+      "value": 0,
+      "parameters": 1399510,
+      "epochs": 10,
+      "train_accuracy": 0.9943518518518518,
+      "validation_accuracy": 0.977,
+      "validation_macro_f1": 0.9767791646385007,
+      "validation_cross_entropy": 0.0961700059291115,
+      "train_validation_gap": 0.01735185185185184
+    },
+    {
+      "name": "l1_0p001",
+      "method": "L1",
+      "value": 0.001,
+      "parameters": 1399510,
+      "epochs": 10,
+      "train_accuracy": 0.9480555555555555,
+      "validation_accuracy": 0.939,
+      "validation_macro_f1": 0.9383119324966209,
+      "validation_cross_entropy": 0.19886821581715244,
+      "train_validation_gap": 0.009055555555555594
+    }
+  ]
+}

@@ -17,4 +17,4 @@ Other formats, not automatically used: https://huggingface.co/datasets/ylecun/mn
 
 My assignment retains the instructor's 14 settings, 5 × 500 Dense architecture, 10 epochs, batch 128 and validation-first selection. External scores are not my measured outcomes.
 
-All three candidate URLs failed to resolve in the local execution environment. Hosted execution remains pending. No full MNIST result has been found.
+All three candidate URLs previously failed to resolve locally. The supplied official NPZ has now been verified byte-for-byte against the expected SHA-256, and two full ten-epoch MNIST development runs have completed. Twelve configurations and all official test evaluations remain pending. Hosted execution remains unverified.

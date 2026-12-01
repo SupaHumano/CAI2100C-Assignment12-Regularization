@@ -42,9 +42,9 @@ I implement the two tasks from Assignment 12: five lambda values for L1, five fo
 
 ## My results
 
-Full MNIST training is pending. I have completed three local smoke checks with a small separate digits fixture, exercising all 14 configurations with the full 1,399,510-parameter architecture. These checks validate code execution, model serialization and result generation, not MNIST accuracy.
+Full MNIST training is partially completed. I verified the official MNIST archive supplied for this assignment and completed the baseline and L1 = 0.001 for ten epochs each on Keras with PyTorch CPU. I have not evaluated the official test or selected a winner. I have completed three local smoke checks with a small separate digits fixture, exercising all 14 configurations with the full 1,399,510-parameter architecture. These checks validate code execution, model serialization and result generation, not MNIST accuracy.
 
-The lab imports the `results.json` produced by a real full MNIST run. I do not invent results or choose a winner before running the experiments.
+My [partial development results](results/development_partial.json) report 99.44% training / 97.70% validation accuracy for the baseline and 94.81% training / 93.90% validation for L1 = 0.001. The L1 setting narrows the gap but reduces validation accuracy; this alone does not establish the best lambda. The remaining twelve configurations are pending. The lab imports the `results.json` produced by a real full MNIST run. I do not invent results or choose a winner before running the experiments.
 
 ## Run my notebook
 
