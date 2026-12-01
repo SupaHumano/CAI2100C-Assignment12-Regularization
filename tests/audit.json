@@ -38,10 +38,25 @@
         "test": 40
       },
       "backend": "torch"
+    },
+    {
+      "configurations": 14,
+      "parameters": 1399510,
+      "checkpoints": 14,
+      "plot_files": 5,
+      "rows": 14,
+      "dataset": "SMOKE_ONLY_SKLEARN_DIGITS_NOT_MNIST",
+      "epochs": 1,
+      "counts": {
+        "train": 100,
+        "validation": 40,
+        "test": 40
+      },
+      "backend": "torch"
     }
   ],
-  "mnist_full_run": "NOT RUN: download unavailable",
-  "repo": "Initialized; public publication in progress",
+  "mnist_full_run": "NOT RUN: download unavailable; no completed results.json found",
+  "repo": "Published; remote source verified",
   "colab": "NOT RUN: hosted runtime unavailable",
   "browser_tests": [
     {
@@ -73,5 +88,6 @@
       "mode": "in-memory HTML with embedded local SVGs"
     }
   ],
-  "missing_local_links": []
+  "missing_local_links": [],
+  "pages": "Live verification unavailable: DNS and web access failed"
 }

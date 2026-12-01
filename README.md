@@ -42,7 +42,7 @@ I implement the two tasks from Assignment 12: five lambda values for L1, five fo
 
 ## My results
 
-Full MNIST training is pending. I have completed two local smoke checks with a small separate digits fixture, exercising all 14 configurations with the full 1,399,510-parameter architecture. These checks validate code execution, model serialization and result generation, not MNIST accuracy.
+Full MNIST training is pending. I have completed three local smoke checks with a small separate digits fixture, exercising all 14 configurations with the full 1,399,510-parameter architecture. These checks validate code execution, model serialization and result generation, not MNIST accuracy.
 
 The lab imports the `results.json` produced by a real full MNIST run. I do not invent results or choose a winner before running the experiments.
 
@@ -50,7 +50,7 @@ The lab imports the `results.json` produced by a real full MNIST run. I do not i
 
 Open [my complete course notebook in Google Colab](https://colab.research.google.com/github/SupaHumano/CAI2100C-Assignment12-Regularization/blob/main/academic/Assignment_12_Course_Submission.ipynb), select GPU if available and choose Runtime → Run all. The default downloads MNIST through Keras (60,000 training and 10,000 test images). An authorized local `mnist.npz` is supported. The official dataset was not bundled in the original assignment ZIP. See [submission guide](docs/SUBMISSION_GUIDE.md).
 
-The complete notebook is published in this repository. [Open it directly in Colab](https://colab.research.google.com/github/SupaHumano/CAI2100C-Assignment12-Regularization/blob/main/academic/Assignment_12_Course_Submission.ipynb). Hosted execution and GitHub Pages deployment remain unverified.
+The complete notebook is published in this repository. [Open it directly in Colab](https://colab.research.google.com/github/SupaHumano/CAI2100C-Assignment12-Regularization/blob/main/academic/Assignment_12_Course_Submission.ipynb). Hosted execution and GitHub Pages deployment remain unverified. My notebook now exports the actual MNIST dataset, five plots, comparison tables, training histories and SHA-256 checksums after all fourteen experiments complete. The evidence ZIP excludes checkpoints; I retain those separately. I can run `python tests/validate_results.py path/to/results.json` to check the structure and arithmetic of the results.
 
 ## Documentation
 

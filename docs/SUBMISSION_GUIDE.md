@@ -7,3 +7,6 @@
 5. Confirm group names and contributions and the course AI-use rules. Share the executed notebook according to Canvas instructions. The exact destination is not specified in the supplied slides.
 
 The private archive retains original instructor files. Hosted Colab execution and Canvas submission remain unverified.
+
+## Final acceptance
+The last code cell creates `Assignment12_MNIST_Evidence.zip` with the actual data arrays, results, CSVs, histories, five figures and SHA-256 checksums; in Colab it requests a download. Download the executed `.ipynb` separately. Validate results with `python tests/validate_results.py path/to/results.json`. These checks verify internal consistency, not independent execution or the source authenticity. Do not submit before the full run finishes. No dataset or results are available from local smoke tests.

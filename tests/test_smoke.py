@@ -35,7 +35,7 @@ with tempfile.TemporaryDirectory() as d:
         assert len(payload["models"])==14
         assert all(r["parameters"]==1399510 for r in payload["models"])
         assert len(list(env["run_dir"].glob("*.keras")))==14
-        assert len(list(env["run_dir"].glob("*.png")))==4
+        assert len(list(env["run_dir"].glob("*.png")))==5
         print("PASS: all 14 configurations; local fixture, not MNIST.")
     finally:
         os.chdir(old)
