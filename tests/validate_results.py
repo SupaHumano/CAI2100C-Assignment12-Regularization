@@ -6,6 +6,7 @@ def require(ok, message):
     if not ok: raise ValueError(message)
 def validate(p):
     require(p.get('dataset')=='MNIST','Not a full MNIST run')
+    require(p.get('dataset_sha256')=='731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1','Missing official dataset hash')
     require(p.get('counts')=={'train':54000,'validation':6000,'test':10000},'Wrong partition sizes')
     require((p.get('epochs'),p.get('width'),p.get('batch_size'),p.get('seed'))==(10,500,128,128),'Wrong experiment settings')
     rows=p.get('models',[])
