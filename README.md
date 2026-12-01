@@ -48,13 +48,13 @@ The lab imports the `results.json` produced by a real full MNIST run. I do not i
 
 ## Run my notebook
 
-Upload `academic/Assignment_12_Course_Submission.ipynb` to [Google Colab](https://colab.research.google.com/), select GPU if available and choose Runtime → Run all. The default downloads MNIST through Keras (60,000 training and 10,000 test images). An authorized local `mnist.npz` is supported. The official dataset was not bundled in the original assignment ZIP. See [submission guide](docs/SUBMISSION_GUIDE.md).
+Open [my complete course notebook in Google Colab](https://colab.research.google.com/github/SupaHumano/CAI2100C-Assignment12-Regularization/blob/main/academic/Assignment_12_Course_Submission.ipynb), select GPU if available and choose Runtime → Run all. The default downloads MNIST through Keras (60,000 training and 10,000 test images). An authorized local `mnist.npz` is supported. The official dataset was not bundled in the original assignment ZIP. See [submission guide](docs/SUBMISSION_GUIDE.md).
 
-After publishing the repository, the intended Colab path is `https://colab.research.google.com/github/SupaHumano/CAI2100C-Assignment12-Regularization/blob/main/academic/Assignment_12_Course_Submission.ipynb`. This path is not yet live: the repository has not been created.
+The complete notebook is published in this repository. [Open it directly in Colab](https://colab.research.google.com/github/SupaHumano/CAI2100C-Assignment12-Regularization/blob/main/academic/Assignment_12_Course_Submission.ipynb). Hosted execution and GitHub Pages deployment remain unverified.
 
 ## Documentation
 
-[Methodology](docs/METHODOLOGY.md) · [Requirements](docs/REQUIREMENTS.md) · [28 questions and answers](docs/PRESENTATION_GUIDE.md) · [Audit](tests/audit.json)
+[Methodology](docs/METHODOLOGY.md) · [Requirements](docs/REQUIREMENTS.md) · [28 questions and answers](docs/PRESENTATION_GUIDE.md) · [Audit](tests/audit.json) · [Oral presentation](docs/ORAL_PRESENTATION.md) · [Dataset source](docs/DATA_SOURCE.md)
 
 ## References
 

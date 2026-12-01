@@ -1,0 +1,6 @@
+private_original/
+assignment12_runs/
+mnist.npz
+*.keras
+__pycache__/
+.ipynb_checkpoints/
