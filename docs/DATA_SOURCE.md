@@ -17,4 +17,4 @@ Other formats, not automatically used: https://huggingface.co/datasets/ylecun/mn
 
 My assignment retains the instructor's 14 settings, 5 × 500 Dense architecture, 10 epochs, batch 128 and validation-first selection. External scores are not my measured outcomes.
 
-The supplied official NPZ has been verified byte-for-byte. Eleven full ten-epoch development runs have completed. Three dropout configurations and the official test remain pending. Hosted execution remains unverified.
+The supplied official NPZ has been verified byte-for-byte. All 14 configurations and the official test have completed, with a second identical test evaluation. Hosted execution remains unverified.

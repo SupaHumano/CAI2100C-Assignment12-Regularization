@@ -1,0 +1,48 @@
+{
+  "mnist_full_run": "PASS",
+  "configurations": 14,
+  "epochs_per_configuration": 10,
+  "total_epochs": 140,
+  "official_test_evaluated_after_selection": true,
+  "second_evaluation": {
+    "notebook_code_cells_executed": 13,
+    "errors": 0,
+    "test_accuracy_max_difference": 0,
+    "test_macro_f1_max_difference": 0,
+    "winners_match": true
+  },
+  "resume_checks": {
+    "actual_checkpoint_skip": true,
+    "corrupted_fixture_rejected": true
+  },
+  "browser_tests": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "actual_full_rows": 14,
+      "qa": 28,
+      "filters": true,
+      "bad_input_rejected": true,
+      "js_errors": 0,
+      "overflow": false
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "actual_full_rows": 14,
+      "qa": 28,
+      "filters": true,
+      "bad_input_rejected": true,
+      "js_errors": 0,
+      "overflow": false
+    }
+  ],
+  "tested_html_git_blob": "0d2e3a05ddfb6bde00f130d2103e9c81d3c5df79",
+  "hosted_colab_verified": false,
+  "hosted_pages_verified": false,
+  "backend": "Keras 3.13.2 / PyTorch CPU"
+}

@@ -2,7 +2,7 @@
 
 Juan Luna Santibanez · Professor Beth Muturi
 
-First-person review notes. Replace any result statement with the actual completed MNIST run; confirm group contributions.
+First-person review notes. The measured MNIST run is complete. Confirm actual group contributions and course AI-use rules.
 
 ### 1. What is overfitting?
 
@@ -90,7 +90,7 @@ I distinguish classification error from the total objective, which includes a pe
 
 ### 22. What is my best setting?
 
-I select the highest validation accuracy, break ties using macro F1 then lower predictive cross-entropy, and read the actual output for each family.
+I select L1 = 0.001, L2 = 0.001 and Dropout = 0.35 by validation. Dropout 0.35 is my overall choice: 97.90% validation and 97.90% official test accuracy. Dropout 0.45 has slightly higher test accuracy, but I do not choose after seeing the test.
 
 ### 23. Why keep a fixed epoch budget?
 

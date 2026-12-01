@@ -42,7 +42,30 @@ I implement the two tasks from Assignment 12: five lambda values for L1, five fo
 
 ## My results
 
-Full MNIST development training: **11 of 14 configurations completed**. I completed the unregularized baseline and all five L1 and five L2 values for ten epochs each, using the verified official archive and Keras 3.13.2 with PyTorch CPU. The best L1 value on validation is 0.001 (93.90%); the best L2 value is 0.001 (97.17%); baseline validation is 97.70%. Dropout and official test evaluation are not yet complete. My [measured development results](results/development_partial.json) are displayed separately from full results. The official test will be evaluated only after all configurations are complete and the validation selection is frozen.
+I completed all 14 configurations (140 epochs) on the verified official MNIST dataset using Keras 3.13.2 with PyTorch CPU. I selected my winners on validation before evaluating all 10,000 official test images.
+
+| Method | Value | Train | Validation | Official test |
+|---|---:|---:|---:|---:|
+| Baseline | 0 | 99.44% | 97.70% | 97.78% |
+| L1 | 0.001 | 94.81% | 93.90% | 94.34% |
+| L1 | 0.01 | 11.24% | 11.23% | 11.35% |
+| L1 | 0.1 | 11.24% | 11.23% | 11.35% |
+| L1 | 1 | 11.24% | 11.23% | 11.35% |
+| L1 | 10 | 11.24% | 11.23% | 11.35% |
+| L2 | 0.001 | 98.47% | 97.17% | 97.44% |
+| L2 | 0.01 | 96.30% | 95.50% | 95.78% |
+| L2 | 0.1 | 11.24% | 11.23% | 11.35% |
+| L2 | 1 | 11.24% | 11.23% | 11.35% |
+| L2 | 10 | 11.24% | 11.23% | 11.35% |
+| Dropout | 0.35 | 99.27% | 97.90% | 97.90% |
+| Dropout | 0.45 | 98.99% | 97.68% | 97.94% |
+| Dropout | 0.5 | 98.77% | 97.43% | 97.46% |
+
+**My selected settings:** L1 = 0.001, L2 = 0.001, Dropout = 0.35. My overall selection is Dropout 0.35 (97.90% validation and 97.90% test). I evaluated all 14 saved models a second time by executing the entire notebook in replay mode; test accuracy and macro F1 matched exactly.
+
+[Final experimental report](docs/FINAL_RESULTS.md) · [Public aggregate results](results/results.json) · [Acceptance report](docs/FINAL_ACCEPTANCE.md)
+
+The public laboratory automatically loads the aggregate evidence. Full histories, original MNIST archive, instructor materials, executed notebook and model files are retained in the private academic package. The original class notebook specifies TensorFlow; my measured local run uses Keras with PyTorch CPU. The public Colab notebook defaults to TensorFlow when available. Hosted Colab and Pages rendering have not been independently verified.
 
 ## Run my notebook
 
